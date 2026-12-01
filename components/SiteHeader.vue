@@ -11,9 +11,13 @@ watch(
   },
 );
 
+const showAboutSection = false;
+
 const links = [
   { href: "/#catalogo", label: "Catálogo" },
-  { href: "/#sobre-nosotros", label: "Sobre nosotros" },
+  ...(showAboutSection
+    ? [{ href: "/#sobre-nosotros", label: "Sobre nosotros" }]
+    : []),
   { href: "/#contacto", label: "Contacto" },
 ];
 </script>

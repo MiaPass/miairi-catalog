@@ -5,6 +5,9 @@ const { categories, featuredProducts, filterByCategory } = useCatalog();
 const route = useRoute();
 const router = useRouter();
 
+/** Temporarily hidden; set to true to restore the section and header link. */
+const showAboutSection = false;
+
 const selectedCategory = computed(() => {
   const value = route.query.categoria;
   return typeof value === "string" && value.length > 0 ? value : null;
@@ -71,8 +74,8 @@ useHead({
         </p>
         <SectionDivider class="mx-auto my-8" />
         <p class="text-pretty text-base leading-relaxed text-ink/80 md:text-lg">
-          Sahumerios, difusores y deco armados y etiquetados a mano en casa.
-          Mirá el catálogo y escribinos por WhatsApp: te ayudamos a elegir.
+          Sahumerios, difusores y deco armados a mano. Mirá el catálogo y
+          escribinos por WhatsApp: te ayudamos a elegir.
         </p>
         <div class="mt-10 flex justify-center">
           <a
@@ -167,6 +170,7 @@ useHead({
     </section>
 
     <section
+      v-if="showAboutSection"
       id="sobre-nosotros"
       class="scroll-mt-24 border-t border-gold/20 bg-surface"
       aria-labelledby="sobre-heading"
