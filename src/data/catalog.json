@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-03-30T12:00:00.000Z",
+  "categories": ["Sahumerios", "Difusores", "Deco"],
+  "products": [
+    {
+      "id": "ejemplo-1",
+      "slug": "producto-de-ejemplo-1",
+      "name": "Producto de ejemplo 1",
+      "category": "Sahumerios",
+      "description": "Ejemplo de sahumerio artesanal. Reemplazá este texto desde Mis Costos.",
+      "price": 2500,
+      "image": null,
+      "featured": true,
+      "available": true
+    },
+    {
+      "id": "ejemplo-2",
+      "slug": "producto-de-ejemplo-2",
+      "name": "Producto de ejemplo 2",
+      "category": "Difusores",
+      "description": "Ejemplo de difusor de aromas. Ideal para ambientes pequeños.",
+      "price": 4800,
+      "image": null,
+      "featured": true,
+      "available": true
+    },
+    {
+      "id": "ejemplo-3",
+      "slug": "producto-de-ejemplo-3",
+      "name": "Producto de ejemplo 3",
+      "category": "Deco",
+      "description": "Pieza de deco de ejemplo. Consultá disponibilidad por WhatsApp.",
+      "price": null,
+      "image": null,
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": "ejemplo-4",
+      "slug": "producto-de-ejemplo-4",
+      "name": "Producto de ejemplo 4",
+      "category": "Sahumerios",
+      "description": "Otro sahumerio de ejemplo para probar el filtro por categoría.",
+      "price": 1800,
+      "image": null,
+      "featured": false,
+      "available": false
+    },
+    {
+      "id": "ejemplo-5",
+      "slug": "producto-de-ejemplo-5",
+      "name": "Producto de ejemplo 5",
+      "category": "Difusores",
+      "description": "Difusor de ejemplo sin stock por ahora; se puede consultar igual.",
+      "price": 6200,
+      "image": null,
+      "featured": true,
+      "available": false
+    },
+    {
+      "id": "ejemplo-6",
+      "slug": "producto-de-ejemplo-6",
+      "name": "Producto de ejemplo 6",
+      "category": "Deco",
+      "description": "Último producto de ejemplo del catálogo inicial.",
+      "price": null,
+      "image": null,
+      "featured": false,
+      "available": true
+    }
+  ]
+}

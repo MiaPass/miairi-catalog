@@ -1,0 +1,7 @@
+[
+  { "wait": 300 },
+  { "click": "a[href='#catalogo']" },
+  { "wait": 900 },
+  { "hover": "article.group\\/product" },
+  { "wait": 400 }
+]

@@ -1,0 +1,4 @@
+[
+  { "click": "a[href='#catalogo']" },
+  { "wait": 1400 }
+]

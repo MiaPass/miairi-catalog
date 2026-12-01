@@ -1,0 +1,4 @@
+[
+  { "hover": "#catalogo article" },
+  { "wait": 500 }
+]

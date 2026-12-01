@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-03-30T15:02:00.000Z",
+  "title": "Design System: MiAiri",
+  "extensions": {
+    "colorMeta": {
+      "oro-etiqueta": {
+        "role": "primary",
+        "displayName": "Oro de etiqueta",
+        "canonical": "#C2A061",
+        "tonalRamp": [
+          "#3D3018",
+          "#5C4824",
+          "#7A6234",
+          "#9A7C48",
+          "#C2A061",
+          "#D4BC8A",
+          "#E6D5B5",
+          "#F5EDE0"
+        ]
+      },
+      "nogal-escrito": {
+        "role": "neutral",
+        "displayName": "Nogal escrito",
+        "canonical": "#4A3A33",
+        "tonalRamp": [
+          "#1C1512",
+          "#2E241F",
+          "#4A3A33",
+          "#6B564C",
+          "#8F766A",
+          "#B39A8E",
+          "#D4C4BB",
+          "#F0E8E3"
+        ]
+      },
+      "crema-papel": {
+        "role": "neutral",
+        "displayName": "Crema de papel",
+        "canonical": "#FBF5EE",
+        "tonalRamp": [
+          "#8A7A68",
+          "#A89580",
+          "#C4B19A",
+          "#D9CBB6",
+          "#E8DCCB",
+          "#F2E8DC",
+          "#FBF5EE",
+          "#FFFCFA"
+        ]
+      },
+      "porcelana-clara": {
+        "role": "neutral",
+        "displayName": "Porcelana clara",
+        "canonical": "#FFFDF9",
+        "tonalRamp": [
+          "#9A9188",
+          "#B5ADA4",
+          "#CDC6BE",
+          "#E0DAD3",
+          "#EDE8E2",
+          "#F7F3EE",
+          "#FFFDF9",
+          "#FFFFFF"
+        ]
+      },
+      "lavanda-sobre": {
+        "role": "secondary",
+        "displayName": "Lavanda de sobre",
+        "canonical": "#9C8BC4",
+        "tonalRamp": [
+          "#3A3150",
+          "#524570",
+          "#6B5C90",
+          "#8474AA",
+          "#9C8BC4",
+          "#B5A8D4",
+          "#D0C8E6",
+          "#EBE7F4"
+        ]
+      },
+      "salvia-jardin": {
+        "role": "secondary",
+        "displayName": "Salvia de jardín",
+        "canonical": "#8FA58A",
+        "tonalRamp": [
+          "#2F3A2D",
+          "#455542",
+          "#5C7058",
+          "#748A70",
+          "#8FA58A",
+          "#A9BBA5",
+          "#C8D5C5",
+          "#E6EEE4"
+        ]
+      },
+      "rosa-empolvado": {
+        "role": "tertiary",
+        "displayName": "Rosa empolvado",
+        "canonical": "#F3DCD6",
+        "tonalRamp": [
+          "#6E4E47",
+          "#8F6A61",
+          "#B08C83",
+          "#CBA9A0",
+          "#E0C4BC",
+          "#F3DCD6",
+          "#F9EBE7",
+          "#FDF6F4"
+        ]
+      },
+      "whatsapp": {
+        "role": "primary",
+        "displayName": "WhatsApp",
+        "canonical": "#25D366",
+        "tonalRamp": [
+          "#0B5C2C",
+          "#108C43",
+          "#18B355",
+          "#25D366",
+          "#4FDE82",
+          "#7FE8A5",
+          "#B6F3CB",
+          "#E3FBEB"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Nombre de marca en el hero."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Títulos de sección y detalle de producto."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Nombres de producto en grilla."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Párrafos, precios y UI de lectura."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Categoría y metadatos en mayúsculas tracking amplio."
+      }
+    },
+    "shadows": [
+      {
+        "name": "fab-contact",
+        "value": "0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1)",
+        "purpose": "Única sombra del sistema: FAB de WhatsApp."
+      }
+    ],
+    "motion": [
+      {
+        "name": "reveal-scroll",
+        "value": "opacity 0→1, translateY 8–16px, 400–600ms ease-out, once",
+        "purpose": "Entrada de secciones y productos al scroll; stagger leve en grilla."
+      },
+      {
+        "name": "gold-line-draw",
+        "value": "scaleX 0→1 from left, ~500ms ease-out, once",
+        "purpose": "Divisores dorados que se dibujan al entrar en viewport."
+      },
+      {
+        "name": "product-hover",
+        "value": "image brightness/opacity shift + underline scaleX; no zoom",
+        "purpose": "Hover de producto tipográfico."
+      },
+      {
+        "name": "fab-enter",
+        "value": "opacity + slight translate, once on load",
+        "purpose": "Aparición única del FAB; sin loop."
+      },
+      {
+        "name": "page-fade",
+        "value": "short opacity fade on route change",
+        "purpose": "Transición suave entre páginas."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce → no animation",
+        "purpose": "Accesibilidad de movimiento."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "CTA principal rectangular en nogal sobre crema.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\">Ver catálogo</button>",
+      "css": ".ds-btn-primary { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; padding: 12px 32px; background: #4A3A33; color: #FBF5EE; border: 0; border-radius: 0; font-family: \"Nunito Sans\", system-ui, sans-serif; font-size: 1rem; font-weight: 500; transition: opacity 0.2s ease; cursor: pointer; } .ds-btn-primary:hover { opacity: 0.8; } .ds-btn-primary:focus-visible { outline: 2px solid #C2A061; outline-offset: 2px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "CTA secundario con borde fino; mismo tamaño táctil.",
+      "html": "<a class=\"ds-btn-ghost\" href=\"#\">Consultar por WhatsApp</a>",
+      "css": ".ds-btn-ghost { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 12px; padding: 12px 24px; background: transparent; color: #4A3A33; border: 1px solid rgba(74, 58, 51, 0.2); border-radius: 0; font-family: \"Nunito Sans\", system-ui, sans-serif; font-size: 1rem; font-weight: 500; text-decoration: none; transition: opacity 0.2s ease; } .ds-btn-ghost:hover { opacity: 0.8; } .ds-btn-ghost:focus-visible { outline: 2px solid #C2A061; outline-offset: 2px; }"
+    },
+    {
+      "name": "Category Filter",
+      "kind": "chip",
+      "refersTo": "filter-active",
+      "description": "Filtro tipográfico subrayado; nunca pill.",
+      "html": "<nav class=\"ds-filter\" aria-label=\"Filtrar por categoría\"><button type=\"button\" class=\"ds-filter-btn is-active\">Todas</button><button type=\"button\" class=\"ds-filter-btn\">Sahumerios</button><button type=\"button\" class=\"ds-filter-btn\">Difusores</button></nav>",
+      "css": ".ds-filter { display: flex; flex-wrap: wrap; gap: 12px 24px; } .ds-filter-btn { min-height: 44px; padding: 0; border: 0; background: transparent; font-family: \"Nunito Sans\", system-ui, sans-serif; font-size: 1rem; letter-spacing: 0.02em; color: rgba(74, 58, 51, 0.55); cursor: pointer; } .ds-filter-btn.is-active { color: #4A3A33; text-decoration: underline; text-decoration-color: #C2A061; text-decoration-thickness: 1px; text-underline-offset: 8px; } .ds-filter-btn:hover { opacity: 0.7; } .ds-filter-btn:focus-visible { outline: 2px solid #C2A061; outline-offset: 2px; }"
+    },
+    {
+      "name": "Product Tile",
+      "kind": "card",
+      "refersTo": "product-card",
+      "description": "Producto editorial sin chrome de card; imagen 4:5.",
+      "html": "<article class=\"ds-product\"><div class=\"ds-product-media\" role=\"img\" aria-label=\"Producto de ejemplo\"></div><p class=\"ds-product-cat\">Sahumerios</p><h3 class=\"ds-product-name\">Producto de ejemplo</h3><p class=\"ds-product-price\">$ 2.500</p></article>",
+      "css": ".ds-product { display: flex; flex-direction: column; gap: 16px; max-width: 280px; font-family: \"Nunito Sans\", system-ui, sans-serif; color: #4A3A33; } .ds-product-media { aspect-ratio: 4 / 5; background: #FBF5EE; border: 1px solid rgba(194, 160, 97, 0.3); transition: filter 0.35s ease, opacity 0.35s ease; } .ds-product:hover .ds-product-media { filter: brightness(1.04); } .ds-product-cat { margin: 0; font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(74, 58, 51, 0.55); } .ds-product-name { margin: 0; font-family: \"Cormorant Garamond\", Georgia, serif; font-size: 1.5rem; font-weight: 400; line-height: 1.25; text-decoration: none; background-image: linear-gradient(#C2A061, #C2A061); background-position: 0 100%; background-repeat: no-repeat; background-size: 0% 1px; transition: background-size 0.35s ease; } .ds-product:hover .ds-product-name { background-size: 100% 1px; } .ds-product-price { margin: 0; font-size: 0.875rem; color: rgba(74, 58, 51, 0.8); }"
+    },
+    {
+      "name": "Site Nav",
+      "kind": "nav",
+      "refersTo": null,
+      "description": "Header crema con logo imagen y links tipográficos.",
+      "html": "<header class=\"ds-nav\"><div class=\"ds-nav-inner\"><span class=\"ds-nav-brand\">MiAiri</span><nav aria-label=\"Principal\"><a class=\"ds-nav-link\" href=\"#\">Catálogo</a><a class=\"ds-nav-link\" href=\"#\">Contacto</a></nav></div></header>",
+      "css": ".ds-nav { background: rgba(251, 245, 238, 0.95); border-bottom: 1px solid rgba(194, 160, 97, 0.25); color: #4A3A33; } .ds-nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; max-width: 72rem; margin: 0 auto; padding: 16px 20px; } .ds-nav-brand { font-family: \"Cormorant Garamond\", Georgia, serif; font-size: 1.75rem; letter-spacing: 0.02em; } .ds-nav-link { margin-left: 24px; font-family: \"Nunito Sans\", system-ui, sans-serif; font-size: 1rem; color: rgba(74, 58, 51, 0.8); text-decoration: none; } .ds-nav-link:hover { color: #4A3A33; text-decoration: underline; text-decoration-color: #C2A061; text-underline-offset: 8px; } .ds-nav-link:focus-visible { outline: 2px solid #C2A061; outline-offset: 2px; }"
+    },
+    {
+      "name": "Section Divider",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Trazo dorado fino; se dibuja al entrar en pantalla.",
+      "html": "<div class=\"ds-divider\" role=\"presentation\" aria-hidden=\"true\"></div>",
+      "css": ".ds-divider { width: 64px; height: 1px; background: rgba(194, 160, 97, 0.7); transform-origin: left center; transform: scaleX(1); } @media (prefers-reduced-motion: no-preference) { .ds-divider.is-enter { animation: ds-draw 500ms ease-out both; } @keyframes ds-draw { from { transform: scaleX(0); } to { transform: scaleX(1); } } }"
+    },
+    {
+      "name": "WhatsApp FAB",
+      "kind": "button",
+      "refersTo": "fab-whatsapp",
+      "description": "Contacto flotante circular (excepción Straight-Edge); única sombra del sistema.",
+      "html": "<a class=\"ds-fab\" href=\"#\" aria-label=\"Consultar por WhatsApp\"><svg viewBox=\"0 0 24 24\" width=\"28\" height=\"28\" aria-hidden=\"true\" fill=\"currentColor\"><path d=\"M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z\"/></svg></a>",
+      "css": ".ds-fab { position: fixed; right: 20px; bottom: 20px; z-index: 50; display: flex; width: 56px; height: 56px; min-width: 56px; min-height: 56px; align-items: center; justify-content: center; background: #25D366; color: #fff; border-radius: 9999px; box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1); transition: opacity 0.2s ease; } .ds-fab:hover { opacity: 0.9; } .ds-fab:focus-visible { outline: 2px solid #C2A061; outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "El taller de la mesa de madera",
+    "overview": "MiAiri se siente como un taller familiar sobre una mesa de madera clara: trabajo a mano, calidez hogareña y un orden editorial. Del aire de boutique chica toma el producto en foco y el espacio para mirar sin prisa. El clima es cálido, artesanal, editorial y sereno; cercano, nunca lujoso ni frío.\n\nLa densidad es baja: mucho aire, tipografía generosa, separadores dorados finos y una grilla de producto 4:5. Las superficies son planas; la profundidad viene del contraste tonal (crema / porcelana) y de las líneas de oro, no de sombras ni capas flotantes. El logo es imagen real, no tipografía inventada.",
+    "keyCharacteristics": [
+      "Mesa clara, producto al frente, tipografía de revista",
+      "Plano por defecto; oro como trazo, no como relleno dominante",
+      "Mobile primero; CTAs grandes y rectos",
+      "Movimiento sutil (opacity + transform); silencio si prefers-reduced-motion",
+      "Honestidad visual: sin lujo falso ni stock genérico"
+    ],
+    "rules": [
+      {
+        "name": "The Gold-as-Line Rule",
+        "body": "El oro aparece como línea o subrayado (1px / decoration), no como fondos grandes ni botones rellenos.",
+        "section": "colors"
+      },
+      {
+        "name": "The Light-World Rule",
+        "body": "El sistema es siempre claro. No hay tema oscuro.",
+        "section": "colors"
+      },
+      {
+        "name": "The Display-for-Names Rule",
+        "body": "Cormorant se reserva para marca, títulos y nombres de producto. La UI operativa (filtros, botones, nav) usa Nunito Sans.",
+        "section": "typography"
+      },
+      {
+        "name": "The Breath Rule",
+        "body": "Preferir aire entre bloques antes que contenedores con borde o tarjeta. Si algo parece “caja”, revisar si alcanza con tipografía + línea dorada.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat-By-Default Rule",
+        "body": "Ninguna card, imagen ni sección usa sombra. Si hace falta separar, usá tono o una línea de oro.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Straight-Edge Rule",
+        "body": "Todo control propio de MiAiri es rectangular. Excepción: FAB de contacto circular por reconocimiento de la plataforma (WhatsApp).",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do poner el producto (foto 4:5 o placeholder tipográfico) como ancla visual.",
+      "Do usar Oro de etiqueta solo como línea, foco o subrayado.",
+      "Do mantener CTAs rectos, grandes y con foco visible oro.",
+      "Do animar con opacity/transform, una vez, y callar si hay reduced-motion.",
+      "Do escribir en español rioplatense, cálido y concreto."
+    ],
+    "donts": [
+      "Don't inventar dark mode, glass, gradientes o sombras en cards.",
+      "Don't usar pills, botones circulares con flecha, zoom-on-hover ni emojis como íconos.",
+      "Don't decir “fabricado” o “aromas propios” en copy visual/UI.",
+      "Don't tratar precios/productos de ejemplo del seed como inventario real.",
+      "Don't mover las rutas de contrato src/data/catalog.json o public/catalog/."
+    ]
+  }
+}
